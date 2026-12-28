@@ -13667,7 +13667,7 @@
   price: free
   status: active
   status_year: 2026
-  aliases: [CineApp, cine-app]
+  aliases: [Cine, CineApp, cine-app]
   description: Self-hosted web client that plays most original files, MKV included, in the browser without transcoding.
   long_tail: true
 
